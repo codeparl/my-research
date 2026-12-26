@@ -7,5 +7,8 @@ The ambition goes beyond a conventional ideas marketplace or document library. I
 ## Documentation
 
 - [Platform vision and concept documentation](docs/platform-vision.md)
+- [Technology business opportunities and business models](docs/technology-business-opportunity-models.md)
 
-This is an evolving concept document. It records the current direction and open questions; it is not yet a final product requirements document, partnership commitment or technical architecture specification.
+The technology-business models document records eight opportunity approaches: technology adaptation, technology integration, API-first businesses, API-powered applications, embedded services and finance, technology aggregation, knowledge marketplaces, and research-backed project marketplaces with AI advisory.
+
+These are related research documents, not a final product requirements document, partnership commitment or technical architecture specification. The opportunities and assumptions should be validated before investment or implementation.
